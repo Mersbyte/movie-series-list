@@ -62,6 +62,6 @@ def test_suggest_movie():
     assert pick["title"] == "Parasite"
 
     all_done = [
-        {"title": "Interstellar", "kind": "Movie", "genre": "Thriller", "done": True, "score": 9.0},
+        {"title": "Interstellar", "kind": "Movie", "genre": "Sci-Fi", "done": True, "score": 9.0},
     ]
     assert suggest_movie(all_done) is None
