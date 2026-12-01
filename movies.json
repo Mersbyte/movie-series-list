@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Inception",
+    "kind": "Movie",
+    "genre": "Sci-Fi",
+    "done": true,
+    "score": 9.0
+  },
+  {
+    "title": "Dark",
+    "kind": "Series",
+    "genre": "Sci-Fi",
+    "done": true,
+    "score": 7.0
+  }
+]
